@@ -4,7 +4,15 @@ A little exercise to get started with the specification phase of the software de
 
 ## Team members
 
-See instructions. Delete this line and replace with a list of the names of your team members, including links to each one's GitHub profile.
+Alfardil Alam https://github.com/alfardil  
+
+Abdul Mendahawi https://github.com/amendahawi  
+
+Galal Bichara https://github.com/gkbichara  
+
+Sam Rawdon https://github.com/SamRawdon  
+
+Mahabub Alif https://github.com/Alif-4   
 
 ## Stakeholders
 
@@ -24,4 +32,4 @@ See instructions. Delete this line and place images of your UML Activity diagram
 
 ## Clickable Prototype
 
-See instructions. Delete this line and place a publicly-accessible link to your clickable prototype here.
+[Figma Clickable Prototype](https://www.figma.com/design/L0lrg8xZViNMR8RQ9ltLTR/wireframe?node-id=0-1&p=f&t=Az4c8fRPl226IJbD-0)
