@@ -1,27 +1,64 @@
-# Specification Phase Exercise
+# Petport — Pet Adoption Product Design
 
-A little exercise to get started with the specification phase of the software development lifecycle. See the [instructions](instructions.md) for more detail.
+**宠物领养产品设计：从用户需求和产品愿景，到用户故事、流程图和可交互原型。**
 
-## Team members
+Petport is a course product-design project that brings pet discovery, trustworthy profiles and shelter communication into one proposed mobile experience. This repository contains requirements and prototypes; it is a specification-stage project.
 
-See instructions. Delete this line and replace with a list of the names of your team members, including links to each one's GitHub profile.
+## The problem and the proposed experience
 
-## Stakeholders
+Adopters encounter scattered listings, uncertain availability and fragmented conversations. Shelter staff need to maintain listings and handle requests with limited time. Petport proposes a shared workflow:
 
-See instructions. Delete this line and replace with the name(s) of the stakeholder(s) you interviewed and lists showing their goals/needs, and problems/frustrations.
+**Browse and filter → inspect a pet profile → save or contact the shelter → submit an application → follow the status.**
 
-## Product Vision Statement
+| User need | Product response |
+| --- | --- |
+| Find a suitable pet | Species, age, size, breed and location filters |
+| Make an informed decision | Profiles with photos, temperament and health information |
+| Return to promising matches | Favorites and saved preferences |
+| Resolve questions | In-app messages and reply notifications |
+| Reduce shelter administration | Listing/status updates and a consolidated request view |
 
-See instructions. Delete this line and place your Product Vision Statement here.
+## Explore the design
 
-## User Requirements
+| Browse | Pet details |
+| --- | --- |
+| ![Petport home wireframe](assets/home.png) | ![Petport pet details wireframe](assets/pet-details.png) |
 
-See instructions. Delete this line and place a list of your User Stories here.
+[Open the clickable Figma prototype](https://www.figma.com/proto/LVHAVQ2Y52o2i5guBrtj5d/SWE-project-1-wireframe?node-id=4-12&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=4%3A12) · [Full wireframe](wireframe.png)
 
-## Activity Diagrams
+The images in this repository can be reviewed directly on GitHub. The interactive prototype is hosted separately in Figma.
 
-See instructions. Delete this line and place images of your UML Activity diagrams here.
+## My contribution — Yuxuan / Esther Feng
 
-## Clickable Prototype
+I wrote the **product vision statement and user requirements**, translating adopter and shelter scenarios into ten user stories. The work connects a user problem to a concrete capability and its intended benefit, giving the team a shared basis for wireframes and interaction design.
 
-See instructions. Delete this line and place a publicly-accessible link to your clickable prototype here.
+**Skills demonstrated:** problem framing, stakeholder-oriented requirements, product scope definition, user-story writing, and communicating requirements to designers and developers.
+
+Research interviews, wireframes, diagrams and the clickable prototype are team deliverables; individual responsibilities are preserved below.
+
+## Design evidence
+
+| Artifact | What to review |
+| --- | --- |
+| [Product vision and ten user stories](docs/requirements.md) | Product positioning and proposed behavior |
+| [Stakeholder research notes](docs/stakeholder-research.md) | Needs, frustrations, proposed success measures and traceability |
+| [Browse activity](diagrams/activity_diagram_browsing.jpeg) | Finding pets by category |
+| [Application activity](diagrams/activity_diagram_application.jpeg) | Submitting an adoption request |
+| [Use-case diagram](diagrams/use_case_diagram.jpeg) | Adopter and shelter interactions |
+| [Class diagram](diagrams/class_diagram.jpeg) | Proposed entities and relationships |
+
+Success measures in the design notes are proposed targets, not measured outcomes from a deployed product.
+
+## Team and course context
+
+NYU Software Engineering, Fall 2025.
+
+| Contributor | Original responsibility |
+| --- | --- |
+| [Jasmine Zhu](https://github.com/jasminezjr) | Clickable prototype |
+| [Esther Feng](https://github.com/yf2685-beep) | Product vision and user requirements |
+| [Eason Huang](https://github.com/GILGAMESH605) | Wireframes |
+| [Majo Salgado](https://github.com/mariajsalgadoq) | Stakeholder interview |
+| [Matthew Zhou](https://github.com/mzhou3299) | UML activity diagrams |
+
+[Original course instructions](instructions.md) · [Complete original specification](docs/original-specification.md) · [License](LICENSE)
